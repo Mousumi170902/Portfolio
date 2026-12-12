@@ -4,6 +4,12 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Mousumi Das | Portfolio</title>
+<meta name="description" content="Mousumi Das: Software Engineer at I Design My Life, building ERP modules, REST API integrations and reports with Python, JavaScript, Node.js, Angular, React and Frappe / ERPNext."/>
+<meta property="og:title" content="Mousumi Das | Software Engineer"/>
+<meta property="og:description" content="Full-Stack Developer: Python, Node.js, Angular, React, Frappe / ERPNext, REST APIs, MySQL."/>
+<meta property="og:image" content="https://portfolio-lemon-nine-98.vercel.app/profile.jpg"/>
+<meta property="og:url" content="https://portfolio-lemon-nine-98.vercel.app/"/>
+<meta property="og:type" content="website"/>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 <style>
@@ -117,7 +123,7 @@ nav::before{content:'';position:absolute;inset:0;background:rgba(3,3,13,.75);bac
 .h-socials a:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 14px rgba(0,245,255,.2);transform:translateY(-2px);}
 
 /* Hero visual */
-.h-vis{display:flex;align-items:center;justify-content:center;animation:sup .7s ease .3s both;}
+.h-vis{display:flex;align-items:center;justify-content:center;animation:sup .7s ease .3s both;overflow-x:clip;}
 .orb-wrap{position:relative;width:340px;height:340px;}
 .orb{width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(0,245,255,.1),rgba(180,79,255,.07),transparent 68%);border:1px solid rgba(0,245,255,.1);display:flex;align-items:center;justify-content:center;position:relative;animation:orbs 22s linear infinite;}
 @keyframes orbs{from{transform:rotate(0);}to{transform:rotate(360deg);}}
@@ -127,7 +133,7 @@ nav::before{content:'';position:absolute;inset:0;background:rgba(3,3,13,.75);bac
 .o-r2::before{top:0;left:50%;transform:translate(-50%,-50%);background:var(--violet);box-shadow:0 0 10px var(--violet);}
 .o-r2::after{bottom:0;left:50%;transform:translate(-50%,50%);background:var(--cyan);box-shadow:0 0 10px var(--cyan);}
 .o-inner{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;animation:orbs 22s linear infinite reverse;}
-.code-box{background:rgba(11,11,34,.9);border:1px solid rgba(0,245,255,.14);border-radius:14px;padding:1.4rem;font-family:'Fira Code',monospace;font-size:.73rem;line-height:1.85;max-width:265px;backdrop-filter:blur(10px);}
+.code-box{background:rgba(11,11,34,.9);border:1px solid rgba(0,245,255,.14);border-radius:14px;padding:1.4rem;font-family:'Fira Code',monospace;font-size:.73rem;line-height:1.85;max-width:290px;backdrop-filter:blur(10px);}
 .cb-dots{display:flex;gap:5px;margin-bottom:1rem;}
 .cb-dots span{width:10px;height:10px;border-radius:50%;}
 .dr{background:#ff5f57;}.dy{background:#febc2e;}.dg{background:#28c840;}
@@ -135,10 +141,10 @@ nav::before{content:'';position:absolute;inset:0;background:rgba(3,3,13,.75);bac
 .ob-badge{position:absolute;background:rgba(11,11,34,.92);border:1px solid rgba(0,245,255,.18);border-radius:9px;padding:.38rem .75rem;font-size:.7rem;font-weight:600;display:flex;align-items:center;gap:.45rem;white-space:nowrap;animation:bfl ease-in-out infinite;}
 @keyframes bfl{0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}}
 .ob1{top:5px;right:-28px;animation-duration:4s;}
-.ob2{bottom:35px;left:-38px;animation-duration:3.5s;animation-delay:1.2s;}
-.ob3{top:48%;right:-52px;animation-duration:5s;animation-delay:2.2s;}
+.ob2{bottom:8px;left:-38px;animation-duration:3.5s;animation-delay:1.2s;}
+.ob3{top:62%;right:-52px;animation-duration:5s;animation-delay:2.2s;}
 .bd{width:7px;height:7px;border-radius:50%;}
-.bc{background:var(--cyan);box-shadow:0 0 5px var(--cyan);}.bv{background:var(--violet);box-shadow:0 0 5px var(--violet);}.bp{background:var(--pink);box-shadow:0 0 5px var(--pink);}
+.bc{background:var(--cyan);box-shadow:0 0 5px var(--cyan);}.bv{background:var(--violet);box-shadow:0 0 5px var(--violet);}.bd.bp{background:var(--pink);box-shadow:0 0 5px var(--pink);}
 
 /* SECTION */
 section{padding:6rem 5%;position:relative;z-index:2;}
@@ -154,9 +160,10 @@ section{padding:6rem 5%;position:relative;z-index:2;}
 .ab-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:5rem;align-items:center;}
 .ab-img{width:290px;height:290px;border-radius:22px;background:var(--card);border:1px solid rgba(0,245,255,.12);display:flex;align-items:center;justify-content:center;font-size:6rem;position:relative;overflow:hidden;color:rgba(0,245,255,.35);}
 .ab-img::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(0,245,255,.07),transparent);}
+.ab-img img{width:100%;height:100%;object-fit:cover;position:relative;}
 .ab-ring{position:absolute;inset:-12px;border:1px solid rgba(0,245,255,.1);border-radius:28px;animation:rp 3s ease-in-out infinite;}
 @keyframes rp{0%,100%{box-shadow:0 0 0 0 rgba(0,245,255,.2);}50%{box-shadow:0 0 0 10px rgba(0,245,255,0);}}
-.stats-r{display:flex;gap:2rem;margin-top:2rem;justify-content:center;}
+.stats-r{display:flex;flex-wrap:wrap;gap:1.2rem 1.8rem;margin-top:2rem;justify-content:center;max-width:340px;}
 .stat{text-align:center;}
 .stat-n{font-size:1.9rem;font-weight:800;color:var(--cyan);font-family:'Fira Code',monospace;}
 .stat-n em{font-size:1.2rem;color:var(--violet);font-style:normal;}
@@ -170,7 +177,7 @@ section{padding:6rem 5%;position:relative;z-index:2;}
 
 /* SKILLS */
 #skills{background:var(--bg2);}
-.sk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;}
+.sk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.4rem;}
 .sk-card{background:var(--card);border:1px solid var(--border);border-radius:15px;padding:1.5rem;transition:all .4s;position:relative;overflow:hidden;}
 .sk-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--violet));transform:scaleX(0);transform-origin:left;transition:transform .4s;}
 .sk-card:hover{border-color:rgba(0,245,255,.22);transform:translateY(-5px);box-shadow:0 20px 40px rgba(0,0,0,.5);}
@@ -210,12 +217,16 @@ section{padding:6rem 5%;position:relative;z-index:2;}
 .tl-role{font-size:.95rem;font-weight:700;color:var(--text);margin-bottom:.12rem;}
 .tl-where{font-size:.8rem;color:var(--violet);margin-bottom:.5rem;}
 .tl-desc{font-size:.8rem;color:var(--text2);line-height:1.75;}
+.tl-desc ul{list-style:none;}
+.tl-desc li{position:relative;padding-left:1rem;margin-bottom:.2rem;}
+.tl-desc li::before{content:'▹';position:absolute;left:0;color:var(--cyan);}
+.tl-desc b{color:var(--text);font-weight:600;}
 .tl-cps{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem;}
 .tc{padding:.14rem .52rem;background:rgba(0,245,255,.06);border:1px solid rgba(0,245,255,.12);border-radius:4px;font-size:.68rem;color:var(--cyan);}
 
 /* PROJECTS */
 #projects{background:var(--bg2);}
-.pj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.7rem;}
+.pj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:1.7rem;}
 .pj-card{background:var(--card);border:1px solid var(--border);border-radius:17px;overflow:hidden;display:flex;flex-direction:column;transition:all .4s;position:relative;}
 .pj-card:hover{transform:translateY(-6px);border-color:rgba(0,245,255,.2);box-shadow:0 25px 50px rgba(0,0,0,.5);}
 .pj-th{height:165px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
@@ -238,11 +249,14 @@ section{padding:6rem 5%;position:relative;z-index:2;}
 #contact{background:var(--bg);}
 .ct-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start;}
 .ct-info h3{font-size:1.2rem;font-weight:700;margin-bottom:.7rem;}
-.ct-info p{color:var(--text2);font-size:.87rem;line-height:1.85;margin-bottom:1.8rem;}
+.ct-info>p{color:var(--text2);font-size:.87rem;line-height:1.85;margin-bottom:1.8rem;}
 .ct-item{display:flex;align-items:center;gap:.9rem;margin-bottom:1rem;}
 .ct-ico{width:40px;height:40px;border-radius:9px;background:rgba(0,245,255,.07);border:1px solid rgba(0,245,255,.12);display:flex;align-items:center;justify-content:center;color:var(--cyan);font-size:.88rem;flex-shrink:0;}
 .ct-l{font-size:.7rem;color:var(--text2);margin-bottom:.08rem;}
 .ct-v{font-size:.86rem;color:var(--text);}
+.ct-v a{color:inherit;text-decoration:none;transition:color .3s;}
+.ct-v a:hover{color:var(--cyan);}
+.f-note{font-size:.7rem;color:var(--text2);margin-top:.6rem;text-align:center;min-height:1rem;}
 .ct-soc{display:flex;gap:.55rem;margin-top:1.6rem;}
 .ct-soc a{width:37px;height:37px;border:1px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text2);text-decoration:none;transition:all .3s;font-size:.82rem;}
 .ct-soc a:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 12px rgba(0,245,255,.2);transform:translateY(-2px);}
@@ -277,6 +291,9 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
 /* RESPONSIVE */
 @media(max-width:900px){
   .hero-in,.ab-grid,.ex-grid,.ct-grid{grid-template-columns:1fr;}
+  .ab-grid>*,.ex-grid>*,.ct-grid>*{min-width:0;}
+  .ai-grid{grid-template-columns:1fr;}
+  .ai-v,.ct-v{overflow-wrap:anywhere;}
   .h-vis,.ab-img-side{display:none;}
   .prof{grid-template-columns:1fr;}
   .f-row{grid-template-columns:1fr;}
@@ -325,7 +342,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="Mousumi_Das_Resumee (1).pdf" class="nav-cta">Resume ↗</a></li>
+      <li><a href="/Mousumi_Das_Resume.pdf" target="_blank" rel="noopener" class="nav-cta">Resume ↗</a></li>
     </ul>
     <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
   </div>
@@ -341,17 +358,16 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
         <span class="hn-l2">Mousumi Das</span>
       </h1>
       <p class="h-title"><span id="typed-el"></span><span class="h-cr">|</span></p>
-      <p class="h-desc">A passionate Full-Stack Developer crafting modern, scalable web applications. I bridge beautiful design and robust backend systems — from database to deployment, pixel to packet.</p>
+      <p class="h-desc">Software Engineer at <strong style="color:var(--text)">I Design My Life</strong>, building ERP modules, REST API integrations and reports on Frappe / ERPNext. I work across the stack, with Python, Node.js and Spring Boot on the back end and Angular and React on the front end.</p>
       <div class="h-btns">
         <a href="#projects" class="btn-g">Explore Work 🚀</a>
         <a href="#contact" class="btn-o">Get In Touch</a>
       </div>
       <div class="h-socials">
-        <a href="https://github.com/Mousumi170902" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/mousumidas1701/" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        
-        <a href="#" title="mousumichirimiri143@gmail.com"><i class="fas fa-envelope"></i></a>
-        
+        <a href="https://github.com/Mousumi170902" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mousumidas1701/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:mousumichirimiri143@gmail.com" title="mousumichirimiri143@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="/Mousumi_Das_Resume.pdf" target="_blank" rel="noopener" title="Resume (PDF)" aria-label="Resume"><i class="fas fa-file-lines"></i></a>
       </div>
     </div>
     <div class="h-vis">
@@ -364,18 +380,18 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
               <div class="cb-dots"><span class="dr"></span><span class="dy"></span><span class="dg"></span></div>
 <pre><span class="kw">const</span> <span class="cl">dev</span> = {
   <span class="pr">name</span>: <span class="st">"Mousumi Das"</span>,
-  <span class="pr">role</span>: <span class="st">"Full-Stack Developer"</span>,
-  <span class="pr">stack</span>: [<span class="st">"React"</span>,
-          <span class="st">"Node.js"</span>],
+  <span class="pr">role</span>: <span class="st">"Software Engineer"</span>,
+  <span class="pr">at</span>: <span class="st">"I Design My Life"</span>,
+  <span class="pr">stack</span>: [<span class="st">"Python"</span>, <span class="st">"Node.js"</span>,
+    <span class="st">"Angular"</span>, <span class="st">"ERPNext"</span>],
   <span class="pr">available</span>: <span class="vl">true</span>
 }
-<span class="cm">// ready to launch!</span>
-<span class="fn">hire</span>(dev); <span class="cm">// 🚀</span></pre>
+<span class="fn">hire</span>(dev); <span class="cm">// 🚀 ready to launch!</span></pre>
             </div>
           </div>
         </div>
-        <div class="ob-badge ob1"><span class="bd bc"></span>React Expert</div>
-        <div class="ob-badge ob2"><span class="bd bv"></span>Node.js Dev</div>
+        <div class="ob-badge ob1"><span class="bd bc"></span>Frappe / ERPNext</div>
+        <div class="ob-badge ob2"><span class="bd bv"></span>Node.js · Angular</div>
         <div class="ob-badge ob3"><span class="bd bp"></span>Available Now!</div>
       </div>
     </div>
@@ -389,32 +405,33 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <div class="fl" style="display:flex;flex-direction:column;align-items:center;">
         <div style="position:relative">
       <div class="ab-img">
-  <img src="/profile.jpg" class="profile-img"  />
+  <img src="/profile.jpg" class="profile-img" alt="Mousumi Das"/>
   <div class="ab-ring"></div>
 </div>
         </div>
         <div class="stats-r">
-          <div class="stat"><p class="stat-n">1<em>+</em></p><p class="stat-l">Years Exp</p></div>
-          <div class="stat"><p class="stat-n">10<em>+</em></p><p class="stat-l">Projects</p></div>
-          
+          <div class="stat"><p class="stat-n">80<em>+</em></p><p class="stat-l">API Integrations</p></div>
+          <div class="stat"><p class="stat-n">85<em>+</em></p><p class="stat-l">DocTypes</p></div>
+          <div class="stat"><p class="stat-n">65<em>+</em></p><p class="stat-l">Reports</p></div>
+          <div class="stat"><p class="stat-n">20<em>+</em></p><p class="stat-l">Automations</p></div>
         </div>
       </div>
       <div class="fr">
         <span class="s-lbl">// about_me</span>
         <h2 class="s-title">Who I Am ✨</h2>
         <div class="s-line"></div>
-        <p style="color:var(--text2);line-height:1.9;font-size:.92rem;margin-bottom:1rem;">Hi! I'm <strong style="color:var(--cyan)">Mousumi Das</strong>, a Full-Stack Developer with a year building modern, scalable web apps. I specialize in React.js and Node.js, turning complex ideas into elegant digital solutions.</p>
-        <p style="color:var(--text2);line-height:1.9;font-size:.92rem;margin-bottom:1rem;">I'm obsessed with clean code, thoughtful UX, and pushing web boundaries. When not coding, I explore space photography, contribute to open-source, and share dev insights online.</p>
-        <div class="chips"><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">MySql</span><span class="chip">JavaScript</span><span class="chip">React.js</span><span class="chip">AWS</span></div>
+        <p style="color:var(--text2);line-height:1.9;font-size:.92rem;margin-bottom:1rem;">Hi! I'm <strong style="color:var(--cyan)">Mousumi Das</strong>, a Software Engineer at <strong style="color:var(--text)">I Design My Life (IDML)</strong>. I turn business processes into clean, automated software: ERP modules, approval workflows, REST API integrations and reports on Frappe / ERPNext, using Python, JavaScript and MySQL.</p>
+        <p style="color:var(--text2);line-height:1.9;font-size:.92rem;margin-bottom:1rem;">Before IDML, I was a Full-Stack Development Intern at BotMakers, building React dashboards and Spring Boot APIs. I hold a PG-DAC from C-DAC Bengaluru and a B.Tech in Computer Science (Data Science). Right now I'm exploring Agentic AI and Power BI.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Angular</span><span class="chip">React.js</span><span class="chip">Frappe / ERPNext</span><span class="chip">MySQL</span><span class="chip">REST APIs</span></div>
         <div class="ai-grid">
           <div class="ai-item"><span class="ai-k">Name:</span><span class="ai-v">Mousumi Das</span></div>
+          <div class="ai-item"><span class="ai-k">Role:</span><span class="ai-v">Software Engineer @ IDML</span></div>
+          <div class="ai-item"><span class="ai-k">Location:</span><span class="ai-v">Pune, Maharashtra 🇮🇳</span></div>
+          <div class="ai-item"><span class="ai-k">Status:</span><span class="ai-v" style="color:var(--cyan)">● Open to opportunities</span></div>
           <div class="ai-item"><span class="ai-k">Email:</span><span class="ai-v">mousumichirimiri143@gmail.com</span></div>
-          <div class="ai-item"><span class="ai-k">Location:</span><span class="ai-v">India 🇮🇳</span></div>
-          <div class="ai-item"><span class="ai-k">Status:</span><span class="ai-v" style="color:var(--cyan)">● Available</span></div>
-          <div class="ai-item"><span class="ai-k">Freelance:</span><span class="ai-v">Open to work</span></div>
           <div class="ai-item"><span class="ai-k">Lang:</span><span class="ai-v">English, Hindi, Bengali</span></div>
         </div>
-        <a href="Mousumi_Das_Resumee (1).pdf" class="btn-g" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;text-decoration:none;"><i class="fas fa-download"></i> Download CV</a>
+        <a href="/Mousumi_Das_Resume.pdf" target="_blank" rel="noopener" class="btn-g" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;text-decoration:none;"><i class="fas fa-download"></i> Download CV</a>
       </div>
     </div>
   </div>
@@ -429,25 +446,27 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <div class="s-line"></div>
     </div>
     <div class="sk-grid">
-      <div class="sk-card fu"><div class="sk-ico ic-c"><i class="fas fa-layer-group"></i></div><p class="sk-ttl">Frontend</p><div class="s-tags"><span class="stg stg-c">React.js</span><span class="stg stg-c">Next.js</span><span class="stg stg-c">TypeScript</span><span class="stg stg-c">JavaScript</span><span class="stg stg-c">Tailwind CSS</span><span class="stg stg-c">Framer Motion</span><span class="stg stg-c">Redux</span><span class="stg stg-c">HTML5/CSS3</span></div></div>
-      <div class="sk-card fu" style="transition-delay:.1s"><div class="sk-ico ic-v"><i class="fas fa-server"></i></div><p class="sk-ttl">Backend</p><div class="s-tags"><span class="stg stg-v">Node.js</span><span class="stg stg-v">Express.js</span><span class="stg stg-v">REST APIs</span><span class="stg stg-v">SpringBoot</span><span class="stg stg-v">JWT</span><span class="stg stg-v">Java</span><span class="stg stg-v">Django</span></div></div>
-      <div class="sk-card fu" style="transition-delay:.2s"><div class="sk-ico ic-p"><i class="fas fa-database"></i></div><p class="sk-ttl">Database & Cloud ☁️</p><div class="s-tags"><span class="stg stg-p">MongoDB</span><span class="stg stg-p">MongoDB</span><span class="stg stg-p">MySQL</span><span class="stg stg-p">Redis</span><span class="stg stg-p">Firebase</span><span class="stg stg-p">AWS</span><span class="stg stg-p">Docker</span><span class="stg stg-p">Vercel</span></div></div>
-      <div class="sk-card fu" style="transition-delay:.3s"><div class="sk-ico ic-g"><i class="fas fa-tools"></i></div><p class="sk-ttl">Tools & Workflow</p><div class="s-tags"><span class="stg stg-g">Git/GitHub</span><span class="stg stg-g">VS Code</span><span class="stg stg-g">Figma</span><span class="stg stg-g">Postman</span><span class="stg stg-g">Jira</span><span class="stg stg-g">Linux</span><span class="stg stg-g">CI/CD</span></div></div>
+      <div class="sk-card fu"><div class="sk-ico ic-c"><i class="fas fa-code"></i></div><p class="sk-ttl">Languages</p><div class="s-tags"><span class="stg stg-c">Python</span><span class="stg stg-c">JavaScript (ES6+)</span><span class="stg stg-c">TypeScript</span><span class="stg stg-c">Java</span><span class="stg stg-c">SQL</span></div></div>
+      <div class="sk-card fu" style="transition-delay:.1s"><div class="sk-ico ic-v"><i class="fas fa-server"></i></div><p class="sk-ttl">Backend</p><div class="s-tags"><span class="stg stg-v">Node.js</span><span class="stg stg-v">Express.js</span><span class="stg stg-v">REST APIs</span><span class="stg stg-v">JWT</span><span class="stg stg-v">Spring Boot</span><span class="stg stg-v">Frappe Framework</span></div></div>
+      <div class="sk-card fu" style="transition-delay:.2s"><div class="sk-ico ic-p"><i class="fas fa-layer-group"></i></div><p class="sk-ttl">Frontend</p><div class="s-tags"><span class="stg stg-p">Angular</span><span class="stg stg-p">React.js</span><span class="stg stg-p">HTML5 / CSS3</span><span class="stg stg-p">Tailwind CSS</span><span class="stg stg-p">Bootstrap</span><span class="stg stg-p">Axios</span><span class="stg stg-p">Responsive Design</span></div></div>
+      <div class="sk-card fu"><div class="sk-ico ic-g"><i class="fas fa-database"></i></div><p class="sk-ttl">Databases</p><div class="s-tags"><span class="stg stg-g">MySQL</span><span class="stg stg-g">PostgreSQL</span><span class="stg stg-g">MongoDB</span><span class="stg stg-g">Firebase</span></div></div>
+      <div class="sk-card fu" style="transition-delay:.1s"><div class="sk-ico ic-c"><i class="fas fa-cubes"></i></div><p class="sk-ttl">ERP · Frappe / ERPNext</p><div class="s-tags"><span class="stg stg-c">Custom DocTypes</span><span class="stg stg-c">Workflows</span><span class="stg stg-c">Server &amp; Client Scripts</span><span class="stg stg-c">RBAC</span><span class="stg stg-c">Custom Reports</span><span class="stg stg-c">Dashboards</span></div></div>
+      <div class="sk-card fu" style="transition-delay:.2s"><div class="sk-ico ic-v"><i class="fas fa-tools"></i></div><p class="sk-ttl">Tools &amp; Exploring</p><div class="s-tags"><span class="stg stg-v">Git / GitHub</span><span class="stg stg-v">Postman</span><span class="stg stg-v">Linux</span><span class="stg stg-v">VS Code</span><span class="stg stg-v">Vercel</span><span class="stg stg-v">Agile / Scrum</span><span class="stg stg-p">Agentic AI ✨</span><span class="stg stg-g">Power BI ✨</span></div></div>
     </div>
     <div class="prof">
       <div class="fu">
         <p class="pt">Core Proficiency</p>
-        <div class="bi"><div class="bt"><span class="bn">React.js / Next.js</span><span class="bp">92%</span></div><div class="btr"><div class="bf" data-w="92"></div></div></div>
-        <div class="bi"><div class="bt"><span class="bn">Node.js / Express</span><span class="bp">88%</span></div><div class="btr"><div class="bf" data-w="88"></div></div></div>
-        <div class="bi"><div class="bt"><span class="bn">JavaScript</span><span class="bp">83%</span></div><div class="btr"><div class="bf" data-w="83"></div></div></div>
-        <div class="bi"><div class="bt"><span class="bn">MongoDB / PostgreSQL</span><span class="bp">85%</span></div><div class="btr"><div class="bf" data-w="85"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">Python / Frappe</span><span class="bp">88%</span></div><div class="btr"><div class="bf" data-w="88"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">JavaScript / TypeScript</span><span class="bp">85%</span></div><div class="btr"><div class="bf" data-w="85"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">Node.js / Express</span><span class="bp">80%</span></div><div class="btr"><div class="bf" data-w="80"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">Angular / React</span><span class="bp">80%</span></div><div class="btr"><div class="bf" data-w="80"></div></div></div>
       </div>
       <div class="fu" style="transition-delay:.15s">
         <p class="pt">Extended Skills</p>
-        <div class="bi"><div class="bt"><span class="bn">HTML5 / CSS3</span><span class="bp">74%</span></div><div class="btr"><div class="bf" data-w="74"></div></div></div>
-        <div class="bi"><div class="bt"><span class="bn">Java / C++</span><span class="bp">76%</span></div><div class="btr"><div class="bf" data-w="76"></div></div></div>
-        <div class="bi"><div class="bt"><span class="bn">MySQL</span><span class="bp">70%</span></div><div class="btr"><div class="bf" data-w="70"></div></div></div>
-        <div class="bi"><div class="bt"><span class="bn">UI / UX Design</span><span class="bp">68%</span></div><div class="btr"><div class="bf" data-w="68"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">REST API Design</span><span class="bp">88%</span></div><div class="btr"><div class="bf" data-w="88"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">MySQL / PostgreSQL</span><span class="bp">85%</span></div><div class="btr"><div class="bf" data-w="85"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">Java / Spring Boot</span><span class="bp">75%</span></div><div class="btr"><div class="bf" data-w="75"></div></div></div>
+        <div class="bi"><div class="bt"><span class="bn">Git / GitHub</span><span class="bp">85%</span></div><div class="btr"><div class="bf" data-w="85"></div></div></div>
       </div>
     </div>
   </div>
@@ -466,15 +485,24 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
         <p class="tl-hd">Work Experience</p>
         <div class="tl">
 
-          <div class="tl-it"><div class="tl-dot"></div><p class="tl-date">Mar 2026 – Present</p><p class="tl-role">Full Stack Java Developer</p><p class="tl-where">Botmakers</p><p class="tl-desc">Building a website for establishing a single national rulebook to ensure consistent competition formats and judging standards across different locations.</p><div class="tl-cps"><span class="tc">React</span><span class="tc">JavaScript</span><span class="tc">CSS</span></div></div>
-          <div class="tl-it"><div class="tl-dot"></div><p class="tl-date">Aug 2025 – Feb 2026</p><p class="tl-role">Full Stack Developer</p><p class="tl-where">CDAC Bangalore</p><p class="tl-desc">Built a website Shiksha Setu (Online learning course management system)  to digitize and streamline the education system by connecting students, teachers, and schools on a single platform. It helps in tracking student performance, improving communication, and enabling better management and decision-making. </p><div class="tl-cps"><span class="tc">React</span><span class="tc">React</span><span class="tc">MongoDB</span></div></div>
+          <div class="tl-it"><div class="tl-dot"></div><p class="tl-date">Feb 2026 – Present</p><p class="tl-role">Software Engineer</p><p class="tl-where">I Design My Life (IDML) · Pune</p><div class="tl-desc"><ul>
+            <li>Built and maintained <b>80+ REST API integrations</b> syncing ERPNext with external systems.</li>
+            <li>Developed <b>85+ DocTypes</b>, approval workflows and <b>65+ reports &amp; dashboards</b>.</li>
+            <li>Automated validations, notifications and data flows with <b>20+ Python &amp; JavaScript scripts</b>.</li>
+            <li>Shipped features through Git feature branches and GitHub pull-request reviews.</li>
+          </ul></div><div class="tl-cps"><span class="tc">Python</span><span class="tc">JavaScript</span><span class="tc">Frappe</span><span class="tc">ERPNext</span><span class="tc">MySQL</span><span class="tc">REST APIs</span></div></div>
+          <div class="tl-it"><div class="tl-dot"></div><p class="tl-date">Nov 2025 – Feb 2026</p><p class="tl-role">Full-Stack Development Intern</p><p class="tl-where">BotMakers Pvt. Ltd.</p><div class="tl-desc"><ul>
+            <li>Built a website that sets a single national rulebook, keeping competition formats and judging standards consistent across locations.</li>
+            <li>Created <b>15+ reusable React components</b> and integrated <b>10+ REST APIs</b> for dashboard and management modules.</li>
+            <li>Resolved <b>20+ UI/UX issues</b> in an Agile team of <b>5+ developers</b>.</li>
+          </ul></div><div class="tl-cps"><span class="tc">React</span><span class="tc">JavaScript</span><span class="tc">Java</span><span class="tc">Spring Boot</span><span class="tc">PostgreSQL</span></div></div>
         </div>
       </div>
       <div class="fr">
         <p class="tl-hd">Education</p>
         <div class="tl">
-          <div class="tl-it"><div class="tl-dot" style="border-color:var(--violet);box-shadow:0 0 10px rgba(180,79,255,.4)"></div><p class="tl-date" style="color:var(--violet)">2020 – 2024</p><p class="tl-role">B.Tech — Computer Science</p><p class="tl-where" style="color:var(--pink)">Shri Shankaracharya Technical Campus</p><p class="tl-desc">Graduated with 8.5 CGPA. Specialized in Software Engineering (Data Science).</p><div class="tl-cps"><span class="tc" style="color:var(--violet);border-color:rgba(180,79,255,.2);background:rgba(180,79,255,.06)">CGPA 8.7</span></div></div>
-          <div class="tl-it"><div class="tl-dot" style="border-color:var(--gold);box-shadow:0 0 10px rgba(255,210,74,.4)"></div><p class="tl-date" style="color:var(--gold)">2025-2026 🏆</p><p class="tl-role">PostGraduate Diploma</p><p class="tl-where" style="color:var(--pink)">CDAC Bangalore</p><p class="tl-desc">Full Stack Java Developer </p><div class="tl-cps"><span class="tc" style="color:var(--gold);border-color:rgba(255,210,74,.2);background:rgba(255,210,74,.06)">Advanced Computing</span>
+          <div class="tl-it"><div class="tl-dot" style="border-color:var(--gold);box-shadow:0 0 10px rgba(255,210,74,.4)"></div><p class="tl-date" style="color:var(--gold)">Aug 2025 – Mar 2026 🏆</p><p class="tl-role">PG-DAC — Post Graduate Diploma in Advanced Computing</p><p class="tl-where" style="color:var(--pink)">C-DAC Bengaluru</p><p class="tl-desc">Full-stack Java development, web technologies and databases. Built Shiksha Setu, a learning management system, as the course project.</p><div class="tl-cps"><span class="tc" style="color:var(--gold);border-color:rgba(255,210,74,.2);background:rgba(255,210,74,.06)">Advanced Computing</span><span class="tc" style="color:var(--gold);border-color:rgba(255,210,74,.2);background:rgba(255,210,74,.06)">Java · Spring Boot</span></div></div>
+          <div class="tl-it"><div class="tl-dot" style="border-color:var(--violet);box-shadow:0 0 10px rgba(180,79,255,.4)"></div><p class="tl-date" style="color:var(--violet)">Jul 2020 – Aug 2024</p><p class="tl-role">B.Tech — Computer Science (Data Science)</p><p class="tl-where" style="color:var(--pink)">Shri Shankaracharya Technical Campus, Bhilai</p><p class="tl-desc">Graduated with a CGPA of 8.53.</p><div class="tl-cps"><span class="tc" style="color:var(--violet);border-color:rgba(180,79,255,.2);background:rgba(180,79,255,.06)">CGPA 8.53</span></div></div>
         </div>
       </div>
     </div>
@@ -495,26 +523,26 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <!-- Project 1 -->
       <div class="pj-card fu">
         <div class="pj-th" style="background:linear-gradient(135deg,#060e1a,#0d2035)">
-          <span class="pj-em">🛒</span>
+          <span class="pj-em">📚</span>
           <div class="pj-ov"></div>
           <span class="pj-ft fc">⭐ Featured</span>
           <span class="pj-num">01</span>
         </div>
         <div class="pj-body">
-          <h3 class="pj-title">Shiksha Setu – Online Learning Platform</h3>
-          <p class="pj-desc">Built using HTML, CSS, JavaScript for frontend, PHP for backend, and MySQL for database. Implemented CRUD operations, responsive UI, and form validation. Used Bootstrap for styling and Git for version control.</p>
+          <h3 class="pj-title">Shiksha Setu – Learning Management System</h3>
+          <p class="pj-desc">Online course platform for Admin, Instructor and Student roles. JWT-secured REST APIs with role-based access, course enrollment, a secure file-upload module, a 10+ table MySQL schema and AI-powered course recommendations. Built as a team project at C-DAC.</p>
           <div class="pj-stack">
-            <span class="ptg">HTML</span>
-            <span class="ptg">CSS</span>
-            <span class="ptg">JavaScript</span>
-            <span class="ptg">PHP</span>
+            <span class="ptg">Java</span>
+            <span class="ptg">Spring Boot</span>
+            <span class="ptg">Spring Security</span>
+            <span class="ptg">JWT</span>
             <span class="ptg">MySQL</span>
-            <span class="ptg">Bootstrap</span>
-            <span class="ptg">Git</span>
+            <span class="ptg">React</span>
+            <span class="ptg">Tailwind</span>
           </div>
           <div class="pj-links">
-            <a href="https://github.com/YASH-MOURYA/Shiksha-Setu.git"><i class="fab fa-github"></i> Code</a>
-            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+            <a href="https://github.com/Mousumi170902/shiksha_Setu" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/YASH-MOURYA/Shiksha-Setu" target="_blank" rel="noopener"><i class="fas fa-users"></i> Team Repo</a>
           </div>
         </div>
       </div>
@@ -522,24 +550,24 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <!-- Project 2 -->
       <div class="pj-card fu" style="transition-delay:.1s">
         <div class="pj-th" style="background:linear-gradient(135deg,#0e0820,#1c1040)">
-          <span class="pj-em">💬</span>
+          <span class="pj-em">🏆</span>
           <div class="pj-ov"></div>
           <span class="pj-ft fv">⭐ Featured</span>
           <span class="pj-num">02</span>
         </div>
         <div class="pj-body">
-          <h3 class="pj-title">My Portfolio – Portfolio</h3>
-          <p class="pj-desc">Designed and developed a personal portfolio website to showcase projects and skills. Implemented responsive design, smooth animations, and modern UI using HTML, CSS, JavaScript, and Tailwind CSS.</p>
+          <h3 class="pj-title">BotLeague – Tournament Platform</h3>
+          <p class="pj-desc">Gaming tournament platform with user registration, team creation, tournament participation and leaderboards. Firebase handles authentication and data; the React front end is built with Vite and Tailwind.</p>
           <div class="pj-stack">
-            <span class="ptg">HTML</span>
-            <span class="ptg">CSS</span>
-            <span class="ptg">JavaScript</span>
+            <span class="ptg">React</span>
+            <span class="ptg">Vite</span>
+            <span class="ptg">Firebase</span>
             <span class="ptg">Tailwind</span>
-            <span class="ptg">Git</span>
+            <span class="ptg">Framer Motion</span>
           </div>
           <div class="pj-links">
-            <a href="https://github.com/Mousumi170902/portfolio-react.git"><i class="fab fa-github"></i> Code</a>
-            <a href="https://portfolio-react-opal-theta.vercel.app/"><i class="fas fa-external-link-alt"></i> Live</a>
+            <a href="https://github.com/Mousumi170902/Botleague" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a href="https://botleague.in/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live</a>
           </div>
         </div>
       </div>
@@ -547,25 +575,23 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <!-- Project 3 -->
       <div class="pj-card fu" style="transition-delay:.2s">
         <div class="pj-th" style="background:linear-gradient(135deg,#061510,#0a2a1a)">
-          <span class="pj-em">📈</span>
+          <span class="pj-em">🔐</span>
           <div class="pj-ov"></div>
           <span class="pj-num">03</span>
         </div>
         <div class="pj-body">
-          <h3 class="pj-title">Botleague – Gaming</h3>
-          <p class="pj-desc">Developed a gaming tournament platform enabling user registration, team creation, and competition participation. Implemented authentication, team management, and ranking systems using modern web technologies.</p>
+          <h3 class="pj-title">Auth &amp; RBAC – Role-Based Access</h3>
+          <p class="pj-desc">JWT login and registration with role-based access control. A Spring Boot backend with Spring Security, a JWT filter and Swagger docs; a React + TypeScript front end with an auth context, Axios client and protected routes.</p>
           <div class="pj-stack">
-            <span class="ptg">HTML</span>
-            <span class="ptg">CSS</span>
-            <span class="ptg">JavaScript</span>
+            <span class="ptg">Java</span>
+            <span class="ptg">Spring Boot</span>
+            <span class="ptg">Spring Security</span>
+            <span class="ptg">JWT</span>
             <span class="ptg">React</span>
-            <span class="ptg">Node.js</span>
-            <span class="ptg">MySQL</span>
-            <span class="ptg">Git</span>
+            <span class="ptg">TypeScript</span>
           </div>
           <div class="pj-links">
-            <a href="https://github.com/Mousumi170902/Botleague.git"><i class="fab fa-github"></i> Code</a>
-            <a href="https://botleague.in/"><i class="fas fa-external-link-alt"></i> Live</a>
+            <a href="https://github.com/Mousumi170902/auth-rbac-assignment" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
           </div>
         </div>
       </div>
@@ -597,8 +623,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
           </div>
 
           <div class="pj-links">
-            <a href="https://github.com/Mousumi170902/Disaster-Management-System.git"><i class="fab fa-github"></i> Code</a>
-            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+            <a href="https://github.com/Mousumi170902/Disaster-Management-System" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
           </div>
         </div>
       </div>
@@ -616,26 +641,26 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
       <div class="s-line"></div>
     </div>
     <div class="ct-grid">
-      <div class="fl">
+      <div class="ct-info fl">
         <h3>Let's Build Something 🚀</h3>
         <p>Open to freelance, full-time roles, or just an interesting conversation. My inbox is always open — reach out anytime!</p>
-        <div class="ct-item"><div class="ct-ico"><i class="fas fa-envelope"></i></div><div><p class="ct-l">Email</p><p class="ct-v">mousumichirimiri143@gmail.com</p></div></div>
-        <div class="ct-item"><div class="ct-ico"><i class="fas fa-phone"></i></div><div><p class="ct-l">Phone</p><p class="ct-v">+91 7024720647</p></div></div>
-        <div class="ct-item"><div class="ct-ico"><i class="fas fa-map-marker-alt"></i></div><div><p class="ct-l">Location</p><p class="ct-v">India 🇮🇳 (Remote OK)</p></div></div>
+        <div class="ct-item"><div class="ct-ico"><i class="fas fa-envelope"></i></div><div><p class="ct-l">Email</p><p class="ct-v"><a href="mailto:mousumichirimiri143@gmail.com">mousumichirimiri143@gmail.com</a></p></div></div>
+        <div class="ct-item"><div class="ct-ico"><i class="fas fa-phone"></i></div><div><p class="ct-l">Phone</p><p class="ct-v"><a href="tel:+917024720647">+91 7024720647</a></p></div></div>
+        <div class="ct-item"><div class="ct-ico"><i class="fas fa-map-marker-alt"></i></div><div><p class="ct-l">Location</p><p class="ct-v">Pune, Maharashtra 🇮🇳</p></div></div>
         <div class="ct-soc">
-          <a href="https://github.com/Mousumi170902"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/mousumidas1701/"><i class="fab fa-linkedin-in"></i></a>
-          
+          <a href="https://github.com/Mousumi170902" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/mousumidas1701/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="mailto:mousumichirimiri143@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
       </div>
-      <div class="ct-form fr">
+      <form class="ct-form fr" id="ct-form" onsubmit="handleSend(event)">
         <div class="f-row">
-          <div class="fg"><label>Your Name</label><input type="text" placeholder="John Doe"/></div>
-          <div class="fg"><label>Your Email</label><input type="email" placeholder="john@example.com"/></div>
+          <div class="fg"><label for="f-name">Your Name</label><input id="f-name" type="text" placeholder="John Doe" required/></div>
+          <div class="fg"><label for="f-email">Your Email</label><input id="f-email" type="email" placeholder="john@example.com" required/></div>
         </div>
-        <div class="fg"><label>Subject</label><input type="text" placeholder="Project Collaboration"/></div>
-        <div class="fg"><label>Message</label><textarea placeholder="Hi Mousumi, I'd love to discuss..."></textarea></div>
-        <button class="f-sub" onclick="handleSend(this)"><i class="fas fa-paper-plane"></i> Launch Message </button>
-      </div>
+        <div class="fg"><label for="f-subj">Subject</label><input id="f-subj" type="text" placeholder="Project Collaboration"/></div>
+        <div class="fg"><label for="f-msg">Message</label><textarea id="f-msg" placeholder="Hi Mousumi, I'd love to discuss..." required></textarea></div>
+        <button type="submit" class="f-sub"><i class="fas fa-paper-plane"></i> Launch Message 🚀</button>
+        <p class="f-note" id="f-note"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -644,8 +669,8 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.8rem 5
 <footer>
   <div class="ft-stars">⭐🌟✨💫🪐🚀⭐</div>
   <p class="ft-logo">&lt; Mousumi Das /&gt;</p>
-  <p class="ft-txt">Designed & built with <span>♥</span> by Mousumi Das · © 2025</p>
-  <p class="ft-txt" style="margin-top:.25rem;font-size:.7rem;opacity:.45">Full-Stack Developer · React · Node.js · Open to Opportunities</p>
+  <p class="ft-txt">Designed &amp; built with <span>♥</span> by Mousumi Das · © <span id="yr" style="color:inherit">2026</span></p>
+  <p class="ft-txt" style="margin-top:.25rem;font-size:.7rem;opacity:.45">Software Engineer @ I Design My Life · Python · Node.js · Angular · Frappe / ERPNext</p>
 </footer>
 
 <button id="topbtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top"><i class="fas fa-rocket"></i></button>
@@ -696,7 +721,7 @@ document.addEventListener('mousemove',e=>{
 });
 
 /* TYPING */
-const phrases=["Full-Stack Developer 🚀","React.js Engineer ⚛️","Node.js Developer 🟢","UI/UX Enthusiast 🎨","Problem Solver 💡","Open Source Lover 🌍"];
+const phrases=["Software Engineer @ IDML 🚀","Full-Stack Developer 💻","Frappe / ERPNext Developer ⚙️","Node.js · Angular · React 🟢","REST API Builder 🔗","Exploring Agentic AI ✨"];
 let pi=0,ci=0,del=false;
 const tel=document.getElementById('typed-el');
 function typeLoop(){
@@ -737,11 +762,20 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
 });
 
 /* CONTACT */
-function handleSend(btn){
-  btn.innerHTML='<i class="fas fa-check"></i> Launched into Space! 🚀';
+/* Opens the visitor's email app with the message filled in (the site has no backend to send mail). */
+function handleSend(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const subject=v('f-subj')||'Hello from your portfolio';
+  const body=v('f-msg')+'\n\n— '+v('f-name')+' ('+v('f-email')+')';
+  window.location.href='mailto:mousumichirimiri143@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  const btn=e.target.querySelector('.f-sub');
+  btn.innerHTML='<i class="fas fa-check"></i> Opening your email app… 🚀';
   btn.style.background='linear-gradient(135deg,#059669,#0d9488)';
-  setTimeout(()=>{btn.innerHTML='<i class="fas fa-paper-plane"></i> Launch Message 🚀';btn.style.background='';},3000);
+  document.getElementById('f-note').textContent='If nothing opens, email mousumichirimiri143@gmail.com directly.';
+  setTimeout(()=>{btn.innerHTML='<i class="fas fa-paper-plane"></i> Launch Message 🚀';btn.style.background='';},4000);
 }
+document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
