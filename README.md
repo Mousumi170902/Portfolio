@@ -1,16 +1,36 @@
-# React + Vite
+# Mousumi Das – Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of **Mousumi Das**, Software Engineer at I Design My Life.
 
-Currently, two official plugins are available:
+**Live:** https://portfolio-lemon-nine-98.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Space theme with an animated canvas starfield, planets and shooting stars
+- Typing animation, custom cursor and scroll-reveal sections
+- About, skills, experience, education, projects and contact sections
+- Contact form that opens the visitor's email app with the message filled in
+- Responsive layout for phones, tablets and desktops
+- Resume download
 
-## Expanding the ESLint configuration
+## Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+index.html   the whole site: markup, styles and scripts
+public/      profile photo and resume PDF (served from the site root)
+```
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:5173. `npm run build` writes the production site to `dist/`, which Vercel deploys.
