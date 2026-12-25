@@ -22,6 +22,9 @@ function onScroll() {
   let active = "";
   for (const s of sections) if (s.getBoundingClientRect().top < innerHeight * 0.4) active = s.id;
   for (const link of $$('#nl a[href^="#"]')) link.classList.toggle("active", link.hash === "#" + active);
+  for (const head of $$(".s-head")) {
+    head.style.setProperty("--p", (head.getBoundingClientRect().top / innerHeight).toFixed(3));
+  }
   for (const line of $$(".tl")) {
     const box = line.getBoundingClientRect();
     line.style.setProperty("--drawn", Math.min(1, Math.max(0, (innerHeight * 0.75 - box.top) / box.height)));
@@ -52,6 +55,29 @@ const seen = new IntersectionObserver((entries) => {
   }
 }, { threshold: 0.08 });
 $$(".fu, .fl, .fr").forEach((el) => seen.observe(el));
+
+/* headings rise word by word */
+for (const title of $$(".s-title")) {
+  title.innerHTML = title.textContent.trim().split(/\s+/)
+    .map((word, i) => `<span class="word" style="--i:${i}">${word}</span>`).join(" ");
+}
+
+/* two moving strips of the tools listed under skills */
+const tools = [...new Set($$("#skills .stg").map((tag) => tag.textContent.trim()))];
+$$(".marquee .track").forEach((track, row) => {
+  const list = tools.filter((_, i) => i % 2 === row);
+  track.innerHTML = [...list, ...list].map((name) => `<span>${name}</span>`).join("");
+});
+
+/* a soft light follows the mouse */
+if (!calm && matchMedia("(pointer: fine)").matches) {
+  addEventListener("pointermove", (e) => {
+    document.documentElement.style.setProperty("--px", e.clientX + "px");
+    document.documentElement.style.setProperty("--py", e.clientY + "px");
+    document.documentElement.style.setProperty("--tx", (e.clientX / innerWidth - 0.5).toFixed(3));
+    document.documentElement.style.setProperty("--ty", (e.clientY / innerHeight - 0.5).toFixed(3));
+  }, { passive: true });
+}
 
 /* cards lean toward the mouse */
 if (!calm && matchMedia("(hover: hover) and (pointer: fine)").matches) {

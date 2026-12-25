@@ -1,8 +1,8 @@
 // A cloud of points that takes a new shape for each section of the page:
 // connected systems, database, DocTypes, pipeline, reports, message.
 import {
-  AdditiveBlending, BufferAttribute, BufferGeometry, Color, Group, PerspectiveCamera,
-  Points, Scene, ShaderMaterial, Vector3, WebGLRenderer,
+  AdditiveBlending, BufferAttribute, BufferGeometry, Color, Group, LineBasicMaterial, LineSegments, PerspectiveCamera,
+  Points, PointsMaterial, Scene, ShaderMaterial, Vector3, WebGLRenderer,
 } from "three";
 
 const COLORS = ["#3ee6c4", "#ffb454", "#8aa2ff", "#3ee6c4", "#ffb454", "#8aa2ff"].map((c) => new Color(c));
@@ -111,6 +111,18 @@ function cloud(count, fill, uniforms) {
   return points;
 }
 
+function lines(pairs, opacity) {
+  const geometry = new BufferGeometry().setFromPoints(pairs);
+  return new LineSegments(geometry, new LineBasicMaterial({
+    transparent: true, opacity, depthWrite: false, blending: AdditiveBlending,
+  }));
+}
+
+const ring = (radius, parts = 160) => Array.from({ length: parts }, (_, i) => {
+  const at = (j) => new Vector3(Math.cos((j / parts) * Math.PI * 2) * radius, 0, Math.sin((j / parts) * Math.PI * 2) * radius);
+  return [at(i), at(i + 1)];
+}).filter((_, i) => i % 3 !== 2).flat(); // dashed
+
 export function createScene(canvas, sections, onShape) {
   const renderer = new WebGLRenderer({ canvas, antialias: false, alpha: true });
   const scene = new Scene();
@@ -135,6 +147,33 @@ export function createScene(canvas, sections, onShape) {
     });
     geometry.setAttribute("rnd", new BufferAttribute(Float32Array.from({ length: count }, R), 1));
   }, uniforms));
+
+  // soft glow: the same points again, larger and faint
+  const glowUniforms = { ...uniforms, uSize: { value: 14 }, uAlpha: { value: 0 } };
+  const main = group.children[0];
+  const glow = new Points(main.geometry, new ShaderMaterial({
+    uniforms: glowUniforms, vertexShader: vertex, fragmentShader: fragment,
+    transparent: true, depthWrite: false, blending: AdditiveBlending,
+  }));
+  glow.frustumCulled = false;
+  if (!small) group.add(glow);
+
+  // lines between the systems on the globe
+  const links = lines(arcs.flatMap((arc) => Array.from({ length: 16 }, (_, i) => [onArc(arc, i / 16), onArc(arc, (i + 1) / 16)]).flat()), 0);
+  group.add(links);
+
+  // two tilted rings that stay around every shape
+  const rings = [lines(ring(3), 0), lines(ring(3.35), 0)];
+  rings[0].rotation.set(1.25, 0, 0.35);
+  rings[1].rotation.set(1.85, 0, -0.5);
+  rings.forEach((r) => group.add(r));
+
+  // faint dust far behind, drifting with the scroll for depth
+  const dustData = Float32Array.from({ length: (small ? 500 : 1400) * 3 }, (_, i) => (R() - 0.5) * [44, 34, 14][i % 3] - (i % 3 === 2 ? 9 : 0));
+  const dustGeometry = new BufferGeometry();
+  dustGeometry.setAttribute("position", new BufferAttribute(dustData, 3));
+  const dust = new Points(dustGeometry, new PointsMaterial({ size: 0.05, color: "#8aa2ff", transparent: true, opacity: 0.55, depthWrite: false }));
+  scene.add(dust);
 
   // bright dots travelling along the arcs of the globe
   const travel = Array.from({ length: 40 }, () => ({ arc: arcs[(R() * arcs.length) | 0], t: R(), speed: 0.12 + R() * 0.25 }));
@@ -161,6 +200,7 @@ export function createScene(canvas, sections, onShape) {
     camera.updateProjectionMatrix();
     const px = ratio * clamp(height / 850, 0.75, 1.5);
     uniforms.uSize.value = 2.6 * px;
+    glowUniforms.uSize.value = 11 * px;
     packetUniforms.uSize.value = 7 * px;
   }
 
@@ -214,6 +254,20 @@ export function createScene(canvas, sections, onShape) {
       positions.setXYZ(i, at.x, at.y, at.z);
     });
     positions.needsUpdate = true;
+
+    const strength = uniforms.uAlpha.value;
+    glowUniforms.uAlpha.value = strength * 0.07;
+    links.material.opacity = strength * 0.22 * clamp(1 - stage * 2);
+    links.material.color.copy(uniforms.uColor.value);
+    rings.forEach((r, i) => {
+      r.material.opacity = strength * (i ? 0.18 : 0.34);
+      r.material.color.copy(COLORS[(Math.floor(stage) + i + 1) % COLORS.length]);
+      r.rotation.y = time * (i ? -0.12 : 0.18);
+    });
+    dust.position.y = (window.scrollY / height) * 0.9 % 6;
+    dust.rotation.y = Math.sin(time * 0.05) * 0.12 + (paused ? 0 : pointer.x * 0.08);
+    // the shape swells toward the reader while it changes
+    camera.position.z = 10 - Math.sin((stage % 1) * Math.PI) * 1.4;
 
     renderer.render(scene, camera);
   }

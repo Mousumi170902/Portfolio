@@ -17,6 +17,7 @@
 </head>
 <body>
 <div class="progress"></div>
+<div class="spot" aria-hidden="true"></div>
 <canvas id="scene" aria-hidden="true"></canvas>
 
 <nav>
@@ -40,7 +41,7 @@
     <div class="hero-copy">
       <p class="h-tag"><span class="h-dot"></span>Open to opportunities</p>
       <p class="h-hi">Hi, I'm <strong>Mousumi Das</strong>, a Software Engineer in Pune.</p>
-      <h1>Business systems don't talk. <em>I connect them.</em></h1>
+      <h1><span>Business systems</span> <span>don't talk.</span> <em>I connect them.</em></h1>
       <p class="h-title"><span id="typed-el"></span>|</p>
       <p class="h-desc">At I Design My Life I build ERP modules, REST API integrations and reports on Frappe / ERPNext, with Python, Node.js and Spring Boot behind, and Angular and React in front.</p>
       <div class="h-btns">
@@ -54,12 +55,22 @@
         <a href="/Mousumi_Das-Resume-agentic-ai.pdf" target="_blank" rel="noopener" title="Resume (PDF)" aria-label="Resume"><i class="fas fa-file-lines"></i></a>
       </div>
     </div>
+    <div class="api-cards" aria-hidden="true">
+      <div class="api-card c1"><p><b>POST</b> /api/orders</p><p><span class="ok">200 OK</span> 42 ms</p></div>
+      <div class="api-card c2"><p><b>SYNC</b> ERPNext → warehouse</p><p><span class="ok">retry 2/4</span> delivered</p></div>
+      <div class="api-card c3"><p><b>GET</b> /api/reports/monthly</p><p><span class="ok">200 OK</span> 118 ms</p></div>
+    </div>
   </div>
 </section>
 
+<div class="marquee" aria-hidden="true">
+  <div class="track"></div>
+  <div class="track back"></div>
+</div>
+
 <section id="about">
   <div class="s-in">
-    <header class="s-head fu">
+    <header class="s-head fu" data-word="ABOUT">
       <span class="s-lbl">// about_me</span>
       <h2 class="s-title">Who I am</h2>
       <p class="s-sub">ERP modules, approval workflows, and the database underneath them.</p>
@@ -98,7 +109,7 @@
 
 <section id="skills">
   <div class="s-in">
-    <header class="s-head fu">
+    <header class="s-head fu" data-word="STACK">
       <span class="s-lbl">// my_toolkit</span>
       <h2 class="s-title">What I work with</h2>
       <p class="s-sub">The building blocks I use to connect systems and ship features.</p>
@@ -132,7 +143,7 @@
 
 <section id="experience">
   <div class="s-in">
-    <header class="s-head fu">
+    <header class="s-head fu" data-word="JOURNEY">
       <span class="s-lbl">// journey</span>
       <h2 class="s-title">Where I have been</h2>
       <p class="s-sub">From a data science degree to integrations running in production.</p>
@@ -168,7 +179,7 @@
 
 <section id="projects">
   <div class="s-in">
-    <header class="s-head fu">
+    <header class="s-head fu" data-word="BUILD">
       <span class="s-lbl">// things_i_built</span>
       <h2 class="s-title">Things I have built</h2>
       <p class="s-sub">Working software, with code or a live demo to open.</p>
@@ -339,7 +350,7 @@
 
 <section id="contact">
   <div class="s-in">
-    <header class="s-head fu">
+    <header class="s-head fu" data-word="HELLO">
       <span class="s-lbl">// lets_connect</span>
       <h2 class="s-title">Send a request</h2>
       <p class="s-sub">Have a role, a project or a question? Write to me.</p>

@@ -13,6 +13,7 @@ a{color:inherit;}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px;}
 #scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
 main,footer{position:relative;z-index:1;}
+main{overflow-x:clip;}
 .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:1001;transform-origin:left;transform:scaleX(var(--scroll,0));
   background:linear-gradient(90deg,var(--teal),var(--blue),var(--amber));}
 
@@ -29,7 +30,7 @@ nav{position:fixed;top:0;width:100%;z-index:1000;padding:0 5%;background:linear-
 .hbg span{display:block;width:22px;height:2px;background:var(--text);}
 
 /* hero */
-section{padding:0 5% 6rem;}
+section{padding:0 5% 6rem;overflow-x:clip;}
 .s-in{max-width:1280px;margin:0 auto;}
 #hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding-top:96px;padding-bottom:64px;}
 .hero-in{max-width:1280px;width:100%;margin:0 auto;}
@@ -213,3 +214,69 @@ footer{border-top:1px solid var(--line);padding:2rem 5% 5rem;text-align:center;c
   .fu,.fl,.fr{opacity:1;translate:none;rotate:none;}
   .tl::before{transform:none;}
 }
+
+/* ---------- richer layer ---------- */
+.spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(420px circle at var(--px,-500px) var(--py,-500px),rgba(62,230,196,.09),transparent 70%);}
+
+/* headline lines swing up into place */
+h1>span,h1>em{display:block;transform-origin:50% 100%;animation:swing-in 1s cubic-bezier(.2,.8,.2,1) both;}
+h1>span:nth-child(2){animation-delay:.12s;}
+h1>em{animation:swing-in 1s .24s cubic-bezier(.2,.8,.2,1) both,shine 7s linear infinite;background-image:linear-gradient(100deg,var(--teal),var(--blue) 30%,var(--amber) 55%,var(--teal) 100%);background-size:220% 100%;filter:drop-shadow(0 0 26px rgba(62,230,196,.28));}
+.s-title .word{display:inline-block;opacity:0;translate:0 .9em;rotate:x -85deg;transition:opacity .6s,translate .8s cubic-bezier(.2,.9,.2,1.15),rotate .8s cubic-bezier(.2,.9,.2,1.15);transition-delay:calc(var(--i) * .09s);}
+.vis .s-title .word{opacity:1;translate:0 0;rotate:0deg;}
+
+/* giant outlined word that slides with the scroll */
+.s-head{position:relative;}
+.s-head::after{content:attr(data-word);position:absolute;left:-2%;top:50%;z-index:-1;font:800 clamp(5rem,19vw,17rem)/1 var(--head);color:transparent;-webkit-text-stroke:1px rgba(138,162,255,.2);white-space:nowrap;pointer-events:none;translate:calc(var(--p,0) * 16vw) -50%;}
+
+/* floating request cards beside the globe */
+#hero .hero-in{position:relative;}
+.api-cards{position:absolute;inset:0;pointer-events:none;perspective:900px;display:none;}
+.api-card{position:absolute;padding:.8rem 1rem;min-width:220px;border-radius:14px;border:1px solid rgba(138,162,255,.3);background:rgba(13,19,36,.78);backdrop-filter:blur(10px);font:400 .74rem/1.8 var(--mono);color:var(--text2);box-shadow:0 24px 50px -18px rgba(0,0,0,.8),0 0 30px -14px var(--blue);
+  animation:float 6s ease-in-out infinite;transform:rotateY(calc(-16deg + var(--tx,0) * 24deg)) rotateX(calc(var(--ty,0) * -18deg));}
+.api-card b{color:var(--blue);font-weight:500;}
+.api-card .ok{color:var(--teal);border:1px solid rgba(62,230,196,.35);border-radius:99px;padding:0 .5rem;margin-right:.4rem;}
+.c1{right:2%;top:2%;}
+.c2{right:34%;top:63%;animation-delay:-2s;}
+.c3{right:-1%;bottom:-2%;animation-delay:-4s;}
+@media(min-width:1100px) and (min-height:600px){.api-cards{display:block;}}
+
+/* moving strips of tools */
+.marquee{position:relative;z-index:1;margin:0 0 2rem;padding:1.6rem 0;overflow:hidden;rotate:-2deg;scale:1.03;}
+.track{display:flex;width:max-content;gap:.8rem;padding:.4rem 0;animation:slide 42s linear infinite;}
+.track.back{animation-direction:reverse;animation-duration:52s;}
+.track span{font:700 clamp(1rem,2vw,1.5rem) var(--head);white-space:nowrap;padding:.5rem 1.3rem;border-radius:99px;border:1px solid var(--line);background:rgba(17,22,38,.8);}
+.track span::before{content:'✦ ';color:var(--teal);}
+.track.back span::before{color:var(--amber);}
+
+/* cards: a light runs round the edge */
+@property --turn{syntax:'<angle>';initial-value:0deg;inherits:false;}
+.sk-card::before,.pj-card::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:0;transition:opacity .3s;z-index:2;
+  background:conic-gradient(from var(--turn),transparent 0 55%,var(--teal),var(--blue),var(--amber),transparent 92%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:turn 3.2s linear infinite;}
+.sk-card:hover::before,.pj-card:hover::before{opacity:1;}
+.sk-ico{transition:rotate .6s,scale .4s;}
+.sk-card:hover .sk-ico{rotate:y 360deg;scale:1.15;}
+
+/* bigger project cards with a moving scan line and an orbit round the icon */
+@media(min-width:900px){.pj-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.pj-desc{font-size:.92rem;}.pj-title{font-size:1.25rem;}}
+.pj-th{height:190px;perspective:600px;}
+.pj-th::before{content:'';position:absolute;left:0;right:0;height:60px;top:-60px;background:linear-gradient(transparent,rgba(62,230,196,.2),transparent);animation:scan 4.5s linear infinite;}
+.pj-th::after{content:'';position:absolute;width:128px;height:128px;border-radius:50%;border:1px dashed rgba(138,162,255,.5);animation:orbit 9s linear infinite;}
+.pj-em{font-size:3.2rem;animation:float 5s ease-in-out infinite;}
+
+/* glowing buttons and timeline dots */
+.btn-g{background-image:linear-gradient(100deg,var(--teal),var(--blue),var(--teal));background-size:200% 100%;animation:shine 4s linear infinite;box-shadow:0 10px 30px -12px var(--teal);}
+.tl-dot{animation:beat 2.4s ease-out infinite;}
+
+@keyframes swing-in{from{opacity:0;transform:perspective(700px) translateY(.6em) rotateX(-80deg);}}
+@keyframes shine{to{background-position:-220% 0;}}
+@keyframes float{50%{translate:0 -12px;}}
+@keyframes slide{to{transform:translateX(-50%);}}
+@keyframes turn{to{--turn:360deg;}}
+@keyframes scan{to{top:100%;}}
+@keyframes orbit{from{transform:rotateX(68deg) rotate(0);}to{transform:rotateX(68deg) rotate(360deg);}}
+@keyframes beat{0%{box-shadow:0 0 0 0 rgba(62,230,196,.7);}70%,100%{box-shadow:0 0 0 10px rgba(62,230,196,0);}}
+
+.still *,.still *::before,.still *::after{animation-play-state:paused!important;}
+@media(prefers-reduced-motion:reduce){.s-title .word{opacity:1;translate:none;rotate:none;}.spot{display:none;}}
