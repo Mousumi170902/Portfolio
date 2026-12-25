@@ -12,8 +12,9 @@ Personal portfolio of **Mousumi Das**, Software Engineer at I Design My Life.
 
 ## Features
 
-- Space theme with an animated canvas starfield, planets and shooting stars
-- Typing animation, custom cursor and scroll-reveal sections
+- 3D point cloud (three.js) that changes shape as you scroll: connected systems, database, DocTypes, pipeline, bar chart, envelope
+- Pause button, reduced-motion support, and a plain page if WebGL is not available
+- Typing animation, 3D scroll reveal and cards that tilt toward the mouse
 - About, skills, experience, education, projects and contact sections
 - Contact form that opens the visitor's email app with the message filled in
 - Responsive layout for phones, tablets and desktops
@@ -22,7 +23,10 @@ Personal portfolio of **Mousumi Das**, Software Engineer at I Design My Life.
 ## Structure
 
 ```
-index.html   the whole site: markup, styles and scripts
+index.html     page content
+src/site.css   styles
+src/site.js    page behaviour
+src/scene.js   3D background
 public/      profile photo and resume PDF (served from the site root)
 ```
 
