@@ -1,3 +1,5 @@
+<img src=".github/banner.svg" alt="Portfolio: A 3D, scroll-driven personal website" width="100%"/>
+
 # Mousumi Das – Portfolio
 
 Personal portfolio of **Mousumi Das**, Software Engineer at I Design My Life.
